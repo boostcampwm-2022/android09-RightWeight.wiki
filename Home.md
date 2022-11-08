@@ -4,7 +4,7 @@
 |:----:|:----:|:----:|:----:|
 |[성재석](https://github.com/jaeseuk)<br>ISFP|[이호성](https://github.com/TRASALBY)<br>ISFJ|[최대윤](https://github.com/yoon6)<br>INTP|[최양욱](https://github.com/sky8492002)<br> INTJ|
 ---
-## ⛳ 그라운드 룰
+## ⛳ [그라운드 룰](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/그라운드-룰)
 ## 📝 스크럼 기록
 
 - [1주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/1주차-스크럼)
