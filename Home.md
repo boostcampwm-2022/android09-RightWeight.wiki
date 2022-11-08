@@ -7,7 +7,7 @@
 ## ⛳ 그라운드 룰
 ## 📝 스크럼 기록
 
-- 1주차 스크럼
+- [1주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/1주차-스크럼)
 
 # 기획
 ### 기획서
