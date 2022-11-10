@@ -96,32 +96,28 @@ description은 테마 속성으로 분리
 
 ### **클래스 명**
 
-단어의 첫 글자만 upper case
+Camel Case를 사용한다.
 
-```kotlin
-class Person
-class User
-```
 
 ### **프로퍼티**
 
-1 대 1 관계면 viewModel
+1 대 1 관계면 타입만 명시 (ex: viewmodel, adapter)
 
-1대1 다 관계면 풀네임
+1대1 다 관계면 풀네임 (ex: activityViewModel, addTaskAdapter)
 
 ```kotlin
 val viewModel: AddTaskViewModel by viewModels()
 val activityViewModel: MainViewModel by viewModels()
-val addTakAdapter = AddTaskAdapter()
+val addTaskAdapter = AddTaskAdapter()
 ```
 
 ### **함수 명**
 
 [코틀린 공식 메소드 네이밍](https://kotlinlang.org/docs/coding-conventions.html#choose-good-names)
 
-첫 단어를 제외한 단어부터 단어의 첫 글자만 upper case
+첫 글자를 소문자로 한 Camel Case
 
-동사 혹은 동사구(동사로 시작)
+동사 혹은 동사구(동사로 시작)를 접두어로 둠
 
 ```kotlin
 fun getPersonId() {}
