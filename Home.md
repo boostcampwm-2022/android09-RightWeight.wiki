@@ -12,6 +12,10 @@
 # 기획
 ### 기획서
 
+### Figma 와이어프레임
+
+https://www.figma.com/file/V4mjNZA4VAEcoKPFz9vDfr/Right-Weight?node-id=104%3A44
+
 ### Feature List
 
 # 개발
