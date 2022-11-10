@@ -19,4 +19,6 @@
 # 개발
 ### 개발 룰
 
+### [Convention](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/Convention)
+
 ### 개발 환경
