@@ -3,33 +3,15 @@
 ### **데이터 바인딩**
 
 - Fragment 또는 Activity 코드 최소화를 위한 데이터바인딩 지향
-- 리사이클러 뷰 아이템의 데이터 클래스는 `XxxItem`, xml의 바인딩 변수는 `item` 사용
-- xml viewModel 바인딩 변수는 `viewModel`
+- xml의 바인딩 변수는 Camel Case를 사용한 클래스명 사용 (단, 소문자로 시작)
+- xml viewModel 바인딩 변수는 `viewModel`, 2개 이상일 시 위 기준을 따름
 
 ### **뷰 ID 네이밍**
 
-- 기본 형식: `[what]\_[where]\_[des]` ex) tv_addCalendar_titleHeader
-    - 섹션을 확실하게 구분할 수 있다.
-    - 언더바로 구분되어 원하는 정보를 골라 읽기 편하다.
-    - des를 읽을 때에는 구분해서 읽을 일이 없다.
-- 각 절에서 두 단어 이상이 혼용될 때는 camel case로 작성.
-- 카멜 케이스로 구분되지 않는 뷰(switch, toolbar, ...)는 풀 네임을 사용.
-- 접두사는 simple style(textView -> tv)
-
-| Prefix | 풀네임 |
-| --- | --- |
-| layout | LinearLayout, ConstraintLayout,include ... |
-| custom | CustomView |
-| tv | TextView |
-| btn | Button |
-| img | ImageView |
-| rv | RecyclerView |
-| cb | CheckBox |
-| cg | CheckGroup |
-| switch | Switch |
-| view | View |
-| toolbar | Toolbar |
-| 그 외 | CamelCase 앞글자 따서 짓기 |
+- 기본 형식: `[what]_[des]` ex) text_view_title
+- 모든 형식을 Snake Case로 작성
+- 모든 view 타입 네이밍은 줄이지 않고 작성
+- 레이아웃 네이밍 : layout_사용처
 
 ### **Drawable**
 
