@@ -361,14 +361,27 @@ fun `일정을_잘못_가져올_때`()
 
 ## **Git** 컨벤션
 
-### Feature 브랜치 네이밍
+### Feature 브랜치 구조
+
+기본적으로 Git Flow를 따른다.
+
+#### Feature branch 네이밍
+
+```jsx
+feature/#Issue number
+```
+
+feature -> sprint -> develop
+
+한 주에 한 번씩 sprint에서 develop로 업데이트 할 때는 PR에 멘토님을 reviewer로 올린다.
+ex: sprint 1~4 -> develop
+
+### Commit Convention
 
 ```jsx
 Issue #<number> type: subject
 
-body(option)
-
-footer(option)
+상세내용(옵션)
 ```
 
 ### Type
@@ -381,7 +394,7 @@ footer(option)
 - **chore:** 프로젝트 환경설정 변경, 빌드 구성 변경 등에 사용되며 프로덕션 코드는 변경되지 않는다.
 - **res**
 
-→ 소문자:
+→ 소문자로 작성
 
 ### Subject
 
@@ -389,46 +402,41 @@ footer(option)
 - 구어체/문장형 X, 명령형으로 작성
 - 마침표 사용 불가
 
-### Body(Option)
-
-- 생략 가능
-- 72자 이내
-- 어떤(What) 작업인지, 작업의 목적(Why)에 대해 작성. 작업을 해결한 방식(How)은 작성 X
-
-### Footer(Option)
-
-[Push/PR Issue 연결](https://www.lesstif.com/gitbook/github-push-pr-pull-request-issue-129008869.html)
-
-- Issue Tracker ID 표시
-- Issue Tracker 유
-    - Fixes: 이슈 수정중 (아직 해결되지 않은 경우)
-    - Resolves: 이슈를 해결했을 때 사용
-    - Ref: 참고할 이슈가 있을 때 사용
-    - Related to: 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)
-
 ### Issue & PR 공통 사항
 
 ```
 라벨 달기(chore, bug, fix, feature, docs, help wanted, wrong, question)
 - project달기
-- Milestone 달기
 - asignees 지정
 ```
+
+### PR 제목 Convention
+
+간단하게 한마디로 설명될 수 있는 구현 사항
 
 ### PR 템플릿
 
 ```markdown
-# PR 내용
 
-...작업 내용...
+## Issue 제목
+
+## 실행 화면 (옵션)
+
+## 작업 내용
+
 ```
+
+### PR merge convention
+
+최소 한 명 이상의 리뷰를 받고 merge 실행하기
 
 ### Issue 템플릿
 
-```markdown
-# 진행 상황
+```markdown 
+# 체크포인트 1
 
-...체크포인트...
+# 체크포인트 2
+
 ```
 
 <br>
