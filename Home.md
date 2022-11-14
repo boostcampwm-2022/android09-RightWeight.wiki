@@ -10,7 +10,7 @@
 - [1주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/1주차-스크럼)
 
 # 기획
-### 기획서
+### [기획서](https://understood-sight-da9.notion.site/Right-Weight-5465d0cba63f464f8f2e43a66248f42e)
 
 ### [Figma 와이어프레임](https://www.figma.com/file/V4mjNZA4VAEcoKPFz9vDfr/Right-Weight?node-id=104%3A44)
 
