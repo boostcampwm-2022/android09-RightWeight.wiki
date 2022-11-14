@@ -4,37 +4,39 @@
 |:----:|:----:|:----:|:----:|
 |[성재석](https://github.com/jaeseuk)<br>ISFP|[이호성](https://github.com/TRASALBY)<br>ISFJ|[최대윤](https://github.com/yoon6)<br>INTP|[최양욱](https://github.com/sky8492002)<br> INTJ|
 ---
-## ⛳ [그라운드 룰](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/그라운드-룰)
+## ⛳ 그라운드 룰
+
+- [그라운드 룰](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/그라운드-룰)
+
 ## 📝 스크럼 기록
 
 - [1주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/1주차-스크럼)
 
-# 기획
-### [기획서](https://understood-sight-da9.notion.site/Right-Weight-5465d0cba63f464f8f2e43a66248f42e)
+## 💡 기획
 
-### [Figma 와이어프레임](https://www.figma.com/file/V4mjNZA4VAEcoKPFz9vDfr/Right-Weight?node-id=104%3A44)
+- [기획서](https://understood-sight-da9.notion.site/Right-Weight-5465d0cba63f464f8f2e43a66248f42e)
 
-### Feature List
+- [Figma 와이어프레임](https://www.figma.com/file/V4mjNZA4VAEcoKPFz9vDfr/Right-Weight?node-id=104%3A44)
 
-# 개발
-### 개발 룰
+- Feature List
 
-### [Convention](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/Convention)
+## 🔧 개발
 
-### 개발 환경
+- [Convention](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/Convention)
 
-안드로이드 스튜디오 버전: Android Studio Dolphin | 2021.3.1 Patch 1
+- 개발 환경
+  > 안드로이드 스튜디오 버전: Android Studio Dolphin | 2021.3.1 Patch 1
 
-Android Gradle Plugin Version: 7.3.1
+  > Android Gradle Plugin Version: 7.3.1
 
-Gradle Version: 7.4
+  > Gradle Version: 7.4
 
-minSDK: 21
+  > minSDK: 21
 
-targetSDK: 32
+  > targetSDK: 32
 
-compileOptions: JavaVersion.VERSION_1_8
+  > compileOptions: JavaVersion.VERSION_1_8
 
-kotlin version: 213-1.7.20-release-for-android-studio-AS6777.52
+  > kotlin version: 213-1.7.20-release-for-android-studio-AS6777.52
 
-라이브러리 버전은 한번 결정 후 특별한 이유가 없으면 변경하지 않는다.
+  > ⚠︎ 라이브러리 버전은 한번 결정 후 특별한 이유가 없으면 변경하지 않는다.
