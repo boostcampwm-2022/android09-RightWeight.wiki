@@ -23,6 +23,10 @@
 
 - Feature List
 
+## 🔩 기술
+
+- [Firebase](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/Firebase)
+
 ## 🔧 개발
 
 - [Convention](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/Convention)
