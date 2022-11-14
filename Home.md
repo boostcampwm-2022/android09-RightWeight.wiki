@@ -24,7 +24,11 @@
 
 - [Convention](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/Convention)
 
-- 개발 환경
+
+<details>
+<summary>개발 환경</summary>
+<div markdown="1">       
+
   > 안드로이드 스튜디오 버전: Android Studio Dolphin | 2021.3.1 Patch 1
 
   > Android Gradle Plugin Version: 7.3.1
@@ -39,4 +43,5 @@
 
   > kotlin version: 213-1.7.20-release-for-android-studio-AS6777.52
 
-  > ⚠︎ 라이브러리 버전은 한번 결정 후 특별한 이유가 없으면 변경하지 않는다.
+  > ⚠︎ 라이브러리 버전은 한번 결정 후 특별한 이유가 없으면 변경하지 않는다.</div>
+</details>
