@@ -25,7 +25,7 @@
 
 ## 🔩 기술
 
-- [Firebase](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/Firebase)
+- [Firebase](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D#firebase)
 
 ## 🔧 개발
 
