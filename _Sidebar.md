@@ -40,7 +40,7 @@
 <summary>4️⃣ 주차</summary>
 <div markdown="1">
 
-- [4주차 스프린트](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주차별-회고#week3)
+- [4주차 스프린트](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주간-스프린트#sprint3-4주차-주간계획)
 - [4주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/4주차-스크럼)
 
 </div>
