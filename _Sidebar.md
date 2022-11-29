@@ -4,24 +4,47 @@
 - [그라운드 룰](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/그라운드-룰)
 
 ## 📝 팀 회의
-### 1️⃣ 주차
+
+
+<details>
+<summary>1️⃣ 주차</summary>
+<div markdown="1">
 
 - [1주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/1주차-스크럼)
 - [1주차 회고](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주차별-회고#week1)
 
-### 2️⃣ 주차
+</div>
+</details>
+
+<details>
+<summary>2️⃣ 주차</summary>
+<div markdown="1">
+
 - [2주차 스프린트](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주간-스프린트#sprint1-2주차-주간계획)
 - [2주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/2주차-스크럼)
 - [2주차 회고](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주차별-회고#week2)
+</div>
+</details>
 
-### 3️⃣ 주차
+<details>
+<summary>3️⃣ 주차</summary>
+<div markdown="1">
+
 - [3주차 스프린트](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주간-스프린트#sprint2-3주차-주간계획)
 - [3주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/3주차-스크럼)
 - [3주차 회고](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주차별-회고#week3)
+</div>
+</details>
 
-### 4️⃣ 주차
+<details>
+<summary>4️⃣ 주차</summary>
+<div markdown="1">
+
 - [4주차 스프린트](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주차별-회고#week3)
 - [4주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/4주차-스크럼)
+
+</div>
+</details>
 
 ## 💡 기획
 
