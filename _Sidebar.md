@@ -52,7 +52,7 @@
 <div markdown="1">
 
 - [5주차 스프린트]()
-- [5주차 스크럼]()
+- [5주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/5주차-스크럼)
 
 </div>
 </details>
