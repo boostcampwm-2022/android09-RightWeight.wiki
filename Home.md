@@ -17,7 +17,7 @@
 |[2주차 스프린트](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주간-스프린트#sprint1-2주차-주간계획)|[2주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/2주차-스크럼)|[2주차 회고](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주차별-회고#week2)|
 |[3주차 스프린트](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주간-스프린트#sprint2-3주차-주간계획)|[3주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/3주차-스크럼)|[3주차 회고](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주차별-회고#week3)|
 |[4주차 스프린트](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주간-스프린트#sprint3-4주차-주간계획)|[4주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/4주차-스크럼)|[4주차 회고](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주차별-회고#week4)|
-|[5주차 스프린트]()|[5주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/5주차-스크럼)|[5주차 회고]()|
+|[5주차 스프린트](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주간-스프린트#sprint4-5주차)|[5주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/5주차-스크럼)|[5주차 회고]()|
 
 ## 💡 기획
 
