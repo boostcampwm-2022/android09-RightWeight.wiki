@@ -51,7 +51,7 @@
 <summary>5️⃣ 주차</summary>
 <div markdown="1">
 
-- [5주차 스프린트]()
+- [5주차 스프린트](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주간-스프린트#sprint4-5주차)
 - [5주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/5주차-스크럼)
 
 </div>
