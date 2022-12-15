@@ -53,6 +53,7 @@
 
 - [5주차 스프린트](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주간-스프린트#sprint4-5주차)
 - [5주차 스크럼](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/5주차-스크럼)
+- [5주차 회고](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/주차별-회고#week5)
 
 </div>
 </details>
