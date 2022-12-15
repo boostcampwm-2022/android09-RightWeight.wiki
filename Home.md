@@ -3,7 +3,7 @@
 |K021|K041|K054|K055|
 |:----:|:----:|:----:|:----:|
 |성재석|이호성|최대윤|최양욱|
-|[Github](https://github.com/jaeseuk)<br>[기술공유](https://github.com/jaeseuk)|[Github](https://github.com/TRASALBY)<br>[기술공유](https://github.com/jaeseuk)|[Github](https://github.com/yoon6)<br>[기술공유](https://github.com/jaeseuk)|[Github](https://github.com/sky8492002)<br>[기술공유](https://github.com/jaeseuk)|
+|[Github](https://github.com/jaeseuk)<br>[기술공유](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0_%EC%84%B1%EC%9E%AC%EC%84%9D)|[Github](https://github.com/TRASALBY)<br>[기술공유](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0_%EC%9D%B4%ED%98%B8%EC%84%B1)|[Github](https://github.com/yoon6)<br>[기술공유](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0_%EC%B5%9C%EB%8C%80%EC%9C%A4)|[Github](https://github.com/sky8492002)<br>[기술공유](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0_%EC%B5%9C%EC%96%91%EC%9A%B1)|
 
 
 ## ⛳ 그라운드 룰
