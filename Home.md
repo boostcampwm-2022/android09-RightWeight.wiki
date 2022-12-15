@@ -31,7 +31,7 @@
 ## 🔩 기술 선택
 
 - [Firebase](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D#firebase) 
-   - Realtime Database와 FireStore 비교
+   - [Realtime Database와 FireStore 비교](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D#firebase-realtime-database-vs-firestore)
    - [FireStore를 API로 사용하기](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D#firebase-%ED%86%B5%EC%8B%A0-%EB%B0%A9%EB%B2%95rest-api)
    - 구글 로그인 OAuth
 - [Room](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/기술-선택#room)
