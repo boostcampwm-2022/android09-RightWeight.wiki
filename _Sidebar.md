@@ -73,6 +73,7 @@
 - [Service](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/기술-선택#service)
 
 ## 🧨 트러블슈팅
+- [특정 상황에서 RecyclerView의 아이템이 사라지는 이슈](https://jaeseuk.notion.site/RecyclerView-b5fa13bab3054b08bf7282894831cc9a)
 
 ## 🔧 개발
 
