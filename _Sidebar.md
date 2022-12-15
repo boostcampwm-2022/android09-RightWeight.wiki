@@ -78,8 +78,8 @@
 
 ## 🎤 기술 공유
 
-- [성재석](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/학습-페이지#k021-성재석)
-- [이호성](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/학습-페이지#k041-이호성)
-- [최대윤](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/학습-페이지#k054-최대윤)
-- [최양욱](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/학습-페이지#k055-최양욱)
+- [성재석](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/기술-공유_성재석)
+- [이호성](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/기술-공유_이호성)
+- [최대윤](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/기술-공유_최대윤)
+- [최양욱](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/기술-공유_최양욱)
 
