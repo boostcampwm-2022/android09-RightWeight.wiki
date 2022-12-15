@@ -29,8 +29,19 @@
 
 ## 🔩 기술
 
-- [Firebase](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D#firebase)
+- [Firebase](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D#firebase) 
+   - Realtime Database와 FireStore 비교
+   - FireStore API로 사용하기
+   - 구글 로그인 OAuth
 - [Room](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/기술-선택#room)
+   - 로컬 DB가 필요한 이유
+   - 오프라인 사용성
+- [Paging]()
+   - 페이징이 필요한 이유
+- [Service]()
+   - WorkManager와 Service 비교
+   - service의 생명주기 관리
+   
 
 ## 🔧 개발
 
