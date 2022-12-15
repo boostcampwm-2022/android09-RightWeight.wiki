@@ -28,7 +28,7 @@
 
 - [Feature List](https://docs.google.com/spreadsheets/d/1SCM3R1OqLmj-SPs5VL4dC4oZy2ffB9quu9o7-dQNMwg/edit?usp=sharing)
 
-## 🔩 기술
+## 🔩 기술 선택
 
 - [Firebase](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D#firebase) 
    - Realtime Database와 FireStore 비교
@@ -43,6 +43,9 @@
    - WorkManager와 Service 비교
    - service의 생명주기 관리
    
+
+## 🧨 트러블슈팅
+
 
 ## 🔧 개발
 
