@@ -2,7 +2,8 @@
 
 |K021|K041|K054|K055|
 |:----:|:----:|:----:|:----:|
-|[성재석](https://github.com/jaeseuk)<br>ISFP|[이호성](https://github.com/TRASALBY)<br>ISFJ|[최대윤](https://github.com/yoon6)<br>INTP|[최양욱](https://github.com/sky8492002)<br> INTJ|
+|성재석|이호성|최대윤|최양욱|
+|[Github](https://github.com/jaeseuk)<br>[기술공유](https://github.com/jaeseuk)|[Github](https://github.com/TRASALBY)<br>[기술공유](https://github.com/jaeseuk)|[Github](https://github.com/yoon6)<br>[기술공유](https://github.com/jaeseuk)|[Github](https://github.com/sky8492002)<br>[기술공유](https://github.com/jaeseuk)|
 
 
 ## ⛳ 그라운드 룰
