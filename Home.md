@@ -25,7 +25,7 @@
 
 - [Figma 와이어프레임](https://www.figma.com/file/V4mjNZA4VAEcoKPFz9vDfr/Right-Weight?node-id=104%3A44)
 
-- Feature List
+- [Feature List](https://docs.google.com/spreadsheets/d/1SCM3R1OqLmj-SPs5VL4dC4oZy2ffB9quu9o7-dQNMwg/edit?usp=sharing)
 
 ## 🔩 기술
 
