@@ -65,12 +65,14 @@
 - [Figma 와이어프레임](https://www.figma.com/file/V4mjNZA4VAEcoKPFz9vDfr/Right-Weight?node-id=104%3A44)
 - [Feature List](https://docs.google.com/spreadsheets/d/1SCM3R1OqLmj-SPs5VL4dC4oZy2ffB9quu9o7-dQNMwg/edit?usp=sharing)
 
-## 🔩 기술
+## 🔩 기술 선택
 
 - [Firebase](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D#firebase)
 - [Room](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/기술-선택#room)
 - [Paging](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D#paging)
 - [Service](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/기술-선택#service)
+
+## 🧨 트러블슈팅
 
 ## 🔧 개발
 
