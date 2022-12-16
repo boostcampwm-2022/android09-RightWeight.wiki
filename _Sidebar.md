@@ -91,4 +91,7 @@
     - [Lottie사용법](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0_%EC%9D%B4%ED%98%B8%EC%84%B1#lottie%EC%82%AC%EC%9A%A9%EB%B2%95)
 - [최대윤](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/기술-공유_최대윤)
 - [최양욱](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/기술-공유_최양욱)
+    - [로그인 응답에 따른 화면 처리 시 Issue - RepeatOnLifeCycle](https://sprinkle-chime-d70.notion.site/Issue-9-a6af1ca672f342388e8c2cb2faeb7aea)
+    - [headerView , Intent Flag](https://sprinkle-chime-d70.notion.site/Issue-14-c7bd5d1552624a40bea2fcc66a23ade7)
+    - [Paging 기법 사용하기](https://sprinkle-chime-d70.notion.site/Paging-b08194b9d2b14010a71a197241aed3c8)
 
