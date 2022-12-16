@@ -86,6 +86,9 @@
     - [중첩된 구조의 루틴 데이터를 한 번에 저장하기](https://jaeseuk.notion.site/bd15bec367a34ecd86f88120e6c89f75)
     - [루틴 세부 데이터의 변경 사항이 반영되었던 이유](https://jaeseuk.notion.site/831985a632224ef68d82c80e53c20d6e)
 - [이호성](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/기술-공유_이호성)
+    - [파이어스토어 API로 요청받기](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0_%EC%9D%B4%ED%98%B8%EC%84%B1#%ED%8C%8C%EC%9D%B4%EC%96%B4%EC%8A%A4%ED%86%A0%EC%96%B4-api%EB%A1%9C-%EC%9A%94%EC%B2%AD%EB%B0%9B%EA%B8%B0)
+    - [코틀린 by 키워드](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0_%EC%9D%B4%ED%98%B8%EC%84%B1#%EC%BD%94%ED%8B%80%EB%A6%B0-by-%ED%82%A4%EC%9B%8C%EB%93%9C)
+    - [Lottie사용법](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0_%EC%9D%B4%ED%98%B8%EC%84%B1#lottie%EC%82%AC%EC%9A%A9%EB%B2%95)
 - [최대윤](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/기술-공유_최대윤)
 - [최양욱](https://github.com/boostcampwm-2022/android09-RightWeight/wiki/기술-공유_최양욱)
 
